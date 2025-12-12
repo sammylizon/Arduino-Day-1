@@ -1,0 +1,25 @@
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+
+# Arduino IDE local junk
+*.lock
+*.log
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Editor / backup junk
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# VS Code settings (optional, if you don't want to sync them)
+.vscode/
